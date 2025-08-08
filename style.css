@@ -1,0 +1,98 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.captcha-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 360px;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #333;
+}
+
+.instruction {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.captcha-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.captcha-item {
+  height: 90px;
+  background-color: #f1f1f1;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.captcha-item:hover {
+  background-color: #e0e0e0;
+}
+
+.captcha-item.selected {
+  border: 2px solid #2196f3;
+  background-color: #e3f2fd;
+}
+
+button {
+  padding: 12px 24px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: #1976d2;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+  height: 18px;
+  margin-top: 10px;
+}
+
+.meme-insult {
+  color: #ff9800;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  min-height: 18px;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

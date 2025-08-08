@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Updating CAPTCHA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="captcha-box">
+    <h2 class="title">One last step</h2>
+    <p class="instruction" id="instruction">Select all images with <strong>crosswalks</strong></p>
+
+    <div class="captcha-grid" id="captcha-grid">
+      <!-- JS will populate this -->
+    </div>
+
+    <p class="meme-insult" id="meme-insult"></p>
+
+    <button id="verify-btn">Verify</button>
+    <p class="error" id="error-msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
